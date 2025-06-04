@@ -1,2 +1,2 @@
 # Проект по дисциплине "Технологии и методы программирования"
-### https://github.com/1Lon1/-/wiki/1.-Team
+### [Команда](https://github.com/1Lon1/-/wiki/1.-Team)
